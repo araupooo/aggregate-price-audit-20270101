@@ -1,4 +1,4 @@
-# ACCOUNT_LINES_AUDIT
-Primary: https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/account-methods/account_lines
+# AGGREGATE_PRICE_AUDIT
+Primary: https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/path-and-order-book-methods/get_aggregate_price
 Synthetic model, not a live node. Rerun python3 check.py
-Cases: lines_balance, limit_field, peer_field, quality_in, quality_out, freeze_peer
+Cases: base_asset, quote_asset, oracles_list, trim_percent, average_price, scale_field
